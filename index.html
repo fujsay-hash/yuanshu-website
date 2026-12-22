@@ -1131,5 +1131,22 @@
       <span>行业理解 × 系统落地</span>
     </div>
   </footer>
+
+  <!-- 51.LA 访问统计：仅正式域名加载，避免本地与预览地址污染数据 -->
+  <script>
+    (() => {
+      if (window.location.hostname !== "www.opob.top") return;
+      const script = document.createElement("script");
+      script.charset = "UTF-8";
+      script.id = "LA_COLLECT";
+      script.src = "//sdk.51.la/js-sdk-pro.min.js";
+      script.onload = () => {
+        if (window.LA && typeof window.LA.init === "function") {
+          window.LA.init({ id: "3SDTb5EUkV5P57dm", ck: "3SDTb5EUkV5P57dm" });
+        }
+      };
+      document.body.appendChild(script);
+    })();
+  </script>
 </body>
 </html>
